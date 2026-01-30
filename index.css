@@ -1,0 +1,94 @@
+.welcome {
+    font-weight: bold;
+    color: #a37b1c;
+    background: #06070f;
+    text-align: center;
+    outline-style: outset;
+    outline-width: 10px;
+    padding: 15px;
+    margin-right: 32%;
+    margin-left: 32%;
+    font-family: "Arsenal SC", sans-serif;
+    font-weight: 700;
+}
+
+body {
+    background-color: #120c1c;
+    background-image: url("oracletrans.png"), linear-gradient(#291047, #200b38);
+    background-size: 1000px 1000px;
+    background-repeat: no-repeat, repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.imgpad {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 30px;
+    padding-bottom: 5px;
+}
+
+.teamsocial {
+    font-weight: bold;
+    color: #a37b1c;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left:44%;
+    margin-right:44%;
+    margin-bottom: 10px;
+    font-family: "Arsenal SC", sans-serif;
+    font-weight: 700;
+    background: #06070f;
+}
+
+.members {
+    font-weight: bold;
+    color: #a37b1c;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left:45%;
+    margin-right:45%;
+    margin-bottom: 10px;
+    font-family: "Arsenal SC", sans-serif;
+    font-weight: 700;
+    background: #06070f;
+}
+
+.divider {
+    font-weight: bold;
+    color: #a37b1c;
+    text-align: center;
+    margin-top: 40px;
+}
+
+a {
+    color: #70520b;
+    font-size: 20px;
+}
+
+nav {
+    text-align: center;
+}
+
+.button {
+    background-color: #06070f;
+    border: 4px solid #a37b1c;
+    border-radius: 6px;
+    color: #a37b1c;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    font-family: "Arsenal SC", sans-serif;
+    font-weight: 700;
+  }
